@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NomeIdadeSimples"/>
+        <attribute name="authors" value="arley.saugusto"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-06 08:10:35 "/>
+        <attribute name="created" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAwOjQzICI7MzUzMw=="/>
+        <attribute name="edited" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAyOjM1ICI7MTszNjQ0"/>
+        <attribute name="edited" value="ZGFuaWxvLmx3YWl0aG1hbTtTQU4wNzE3NDY3VzExLTE7MjAyNS0wNy0zMDsiMDk6NTY6MTAgIjszOzM4MTk="/>
+        <attribute name="edited" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NjRXMTEtMTsyMDI1LTA4LTA2OyIwODoxMDozNSAiOzM7MzcxNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nomeFuncionario" type="String" array="False" size=""/>
+            <declare name="vendaPessoaReais" type="Integer" array="False" size=""/>
+            <declare name="comissao" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite o nome do funcion&#225;rio&quot;" newline="True"/>
+            <input variable="nomeFuncionario"/>
+            <output expression="&quot;Digite quanto a pessoa vendeu em reais&quot;" newline="True"/>
+            <input variable="vendaPessoaReais"/>
+            <assign variable="comissao" expression="0.1* vendaPessoaReais"/>
+            <output expression="&quot;O funcion&#225;rio receber&#225; &quot; &amp;comissao&amp; &quot; reais de comiss&#227;o.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

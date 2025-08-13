@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NomeIdadeSimples"/>
+        <attribute name="authors" value="arley.saugusto"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-04 09:37:09 "/>
+        <attribute name="created" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAwOjQzICI7MzUzMw=="/>
+        <attribute name="edited" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAyOjM1ICI7MTszNjQ0"/>
+        <attribute name="edited" value="ZGFuaWxvLmx3YWl0aG1hbTtTQU4wNzE3NDY3VzExLTE7MjAyNS0wNy0zMDsiMDk6NTY6MTAgIjszOzM4MTk="/>
+        <attribute name="edited" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NjRXMTEtMTsyMDI1LTA4LTA0OyIwOTozNzowOSAiOzc7MzczMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite um n&#250;mero&quot;" newline="True"/>
+            <input variable="numero"/>
+            <if expression="numero &lt; 100">
+                <then>
+                    <output expression="&quot;O numero &#233; menor que 100&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="numero &gt; 100">
+                        <then>
+                            <output expression="&quot;O n&#250;mero &#233; maior que 100&quot;" newline="True"/>
+                        </then>
+                        <else/>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

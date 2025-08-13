@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NomeIdadeSimples"/>
+        <attribute name="authors" value="arley.saugusto"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-04 09:46:34 "/>
+        <attribute name="created" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAwOjQzICI7MzUzMw=="/>
+        <attribute name="edited" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDctMzA7IjA3OjAyOjM1ICI7MTszNjQ0"/>
+        <attribute name="edited" value="ZGFuaWxvLmx3YWl0aG1hbTtTQU4wNzE3NDY3VzExLTE7MjAyNS0wNy0zMDsiMDk6NTY6MTAgIjszOzM4MTk="/>
+        <attribute name="edited" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NjRXMTEtMTsyMDI1LTA4LTA0OyIwOTo0NjozNCAiOzM7MzcyNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero1" type="Integer" array="False" size=""/>
+            <declare name="numero2" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite o primeiro numero&quot;" newline="True"/>
+            <input variable="numero1"/>
+            <output expression="&quot;Digite o segundo n&#250;mero&quot;" newline="True"/>
+            <input variable="numero2"/>
+            <if expression="numero1&gt; numero2 || numero2 &gt; numero1">
+                <then>
+                    <assign variable="mensagem" expression="&quot; O primeiro numero &#233; maior que o segundo num digitado.&quot;"/>
+                </then>
+                <else>
+                    <if expression="idadePessoa&lt;18">
+                        <then>
+                            <assign variable="mensagem" expression="&quot;A pessoa &#233; um adolescente&quot;"/>
+                        </then>
+                        <else/>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
